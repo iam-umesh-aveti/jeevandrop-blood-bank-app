@@ -1,0 +1,23 @@
+/* JeevanDrop theme: visual styles only */
+:root{--red:#b4232c;--dark:#7d151c;--ink:#1c1d22;--line:#e6e6ea}
+html body{background:#f7f7f9 !important;color:var(--ink)}
+body [class$="-container"],body [class$="-hero"]{background-color:transparent}
+h1,h2,h3{letter-spacing:-.01em}
+[class*="card"]:not([class*="container"]){background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 0 -3px #cfcfd7,0 24px 40px rgba(28,29,34,.14);transition:transform .25s}
+[class*="card"]:not([class*="container"]):hover{transform:perspective(700px) rotateX(5deg) translateY(-8px)}
+button,input[type=submit],button[style]{background:var(--red) !important;color:#fff !important;border:0 !important;border-radius:10px !important;min-height:44px;padding:0 20px !important;font-weight:600;cursor:pointer;box-shadow:0 5px 0 var(--dark),0 12px 20px rgba(180,35,44,.28);margin:4px;height:auto !important}
+button:active,input[type=submit]:active{transform:translateY(4px);box-shadow:0 1px 0 var(--dark)}
+input:not([type=submit]):not([type=radio]):not([type=checkbox]),select{min-height:42px;border:1px solid #c9cad1 !important;border-radius:8px;padding:0 12px;box-shadow:inset 0 3px 6px rgba(28,29,34,.1);box-sizing:border-box;background:#fff}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+form table{margin-left:auto;margin-right:auto;border:0}
+form table td{padding:8px}
+table[border="10"]{border:0 !important;border-collapse:separate;border-spacing:0;background:#fff !important;border-radius:16px;overflow:hidden;box-shadow:0 8px 0 -3px #cfcfd7,0 24px 40px rgba(28,29,34,.14);margin:24px auto}
+table[border="10"] th,table[border="10"] td{border:0 !important;border-bottom:1px solid var(--line) !important;background:#fff !important;padding:14px 16px !important;text-align:left}
+table[border="10"] th{background:#f0f0f3 !important}
+#div_login{border:0 !important;border-radius:20px !important;overflow:hidden;background:#fff;box-shadow:0 10px 0 -3px #d5d5dc,0 30px 60px rgba(28,29,34,.18) !important}
+#div_login h1{background:linear-gradient(145deg,#cf2f39,#86161e) !important;color:#fff}
+@media(max-width:700px){table[border="10"]{display:block;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none !important}[class*="card"]:hover{transform:none !important}}
+.jd-nav{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.jd-nav a{background:var(--red);color:#fff;text-decoration:none;font-size:16px;line-height:1.2;padding:12px 18px;border-radius:10px;box-shadow:0 5px 0 var(--dark)}
+.jd-nav a:active{transform:translateY(4px);box-shadow:0 1px 0 var(--dark)}
