@@ -32,3 +32,11 @@ table[border="10"] th{background:#f0f0f3 !important}
 .home-text{font-size:22px}
 input[name=but_logout]{position:fixed;top:16px;right:16px;z-index:50;height:auto !important;background:#fff !important;color:var(--red) !important;border:1px solid var(--red) !important;box-shadow:0 5px 0 #f0c4c7}
 .home-image{border-radius:24px;box-shadow:0 30px 60px rgba(180,35,44,.25)}
+
+/* login card fit fix */
+#div_login{height:auto !important;width:100% !important;max-width:400px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.container:has(#div_login){width:100%;max-width:440px;padding:0 16px;box-sizing:border-box}
+#div_login div{margin:0 !important;padding:0 !important;clear:none}
+#div_login .textbox,#div_login input[type=text],#div_login input[type=password]{width:100% !important;box-sizing:border-box;margin:0 !important}
+#div_login input[type=submit]{width:100% !important;margin:8px 0 0 !important;background:var(--red) !important}
+.jd-brand,.jd-sub{font-family:inherit}
