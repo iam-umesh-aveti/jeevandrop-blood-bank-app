@@ -65,18 +65,17 @@ In the server's security group, allow these inbound ports **from your own IP onl
 ## Step 1: Update the server and install Git, Docker and Java
 
     sudo dnf update -y
-    sudo dnf install -y git docker java-21-amazon-corretto nodejs
-
-Node.js is needed for SonarQube's JavaScript analysis.
+    sudo dnf install -y git docker java-21-amazon-corretto
 
 ## Step 2: Start Docker
 
-    sudo systemctl enable --now docker
+    sudo systemctl start docker && systemctl status docker
     sudo usermod -aG docker ec2-user
     docker --version
     git --version
 
 ## Step 3: Install Jenkins
+### consider updated repo from official jenkins
 
     sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
     sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
@@ -107,11 +106,6 @@ Go to **Manage Jenkins -> Plugins -> Available plugins**, install these and rest
 - Git (usually installed already)
 
 ## Step 6: Run SonarQube
-
-SonarQube needs this system setting first:
-
-    sudo sysctl -w vm.max_map_count=262144
-    echo "vm.max_map_count=262144" | sudo tee /etc/sysctl.d/99-sonarqube.conf
 
 Then start it:
 
