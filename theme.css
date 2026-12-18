@@ -1,6 +1,6 @@
 /* JeevanDrop theme: visual styles only */
 :root{--red:#b4232c;--dark:#7d151c;--ink:#1c1d22;--line:#e6e6ea}
-html body{background:#f7f7f9 !important;color:var(--ink)}
+html body{background:radial-gradient(circle at 12% 8%,#ffd9dc 0,transparent 40%),radial-gradient(circle at 92% 28%,#ffe9d6 0,transparent 35%),radial-gradient(circle at 50% 100%,#f7c5ca 0,transparent 45%),#fff7f7 fixed !important;color:var(--ink);min-height:100vh}
 body [class$="-container"],body [class$="-hero"]{background-color:transparent}
 h1,h2,h3{letter-spacing:-.01em}
 [class*="card"]:not([class*="container"]){background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 0 -3px #cfcfd7,0 24px 40px rgba(28,29,34,.14);transition:transform .25s}
@@ -14,10 +14,21 @@ form table td{padding:8px}
 table[border="10"]{border:0 !important;border-collapse:separate;border-spacing:0;background:#fff !important;border-radius:16px;overflow:hidden;box-shadow:0 8px 0 -3px #cfcfd7,0 24px 40px rgba(28,29,34,.14);margin:24px auto}
 table[border="10"] th,table[border="10"] td{border:0 !important;border-bottom:1px solid var(--line) !important;background:#fff !important;padding:14px 16px !important;text-align:left}
 table[border="10"] th{background:#f0f0f3 !important}
-#div_login{border:0 !important;border-radius:20px !important;overflow:hidden;background:#fff;box-shadow:0 10px 0 -3px #d5d5dc,0 30px 60px rgba(28,29,34,.18) !important}
-#div_login h1{background:linear-gradient(145deg,#cf2f39,#86161e) !important;color:#fff}
 @media(max-width:700px){table[border="10"]{display:block;overflow-x:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none !important}[class*="card"]:hover{transform:none !important}}
 .jd-nav{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
 .jd-nav a{background:var(--red);color:#fff;text-decoration:none;font-size:16px;line-height:1.2;padding:12px 18px;border-radius:10px;box-shadow:0 5px 0 var(--dark)}
 .jd-nav a:active{transform:translateY(4px);box-shadow:0 1px 0 var(--dark)}
+
+#div_login{max-width:400px;margin:12vh auto 0;padding:36px;box-sizing:border-box;background:rgba(255,255,255,.75) !important;backdrop-filter:blur(14px);border:1px solid #fff !important;border-radius:24px !important;box-shadow:0 12px 0 -4px #ecc,0 40px 70px rgba(180,35,44,.2) !important;display:flex;flex-direction:column;gap:16px}
+#div_login h1{margin:0;font-size:30px;background:none !important;color:var(--ink) !important;padding:0 !important}
+#div_login .textbox{width:100%;margin:0 !important}
+.jd-brand{font-size:22px;color:var(--red)}
+.jd-sub{margin:0;color:#55565e}
+.jd-nav{background:rgba(255,255,255,.7);backdrop-filter:blur(12px);border:1px solid #fff;border-radius:18px;padding:10px 14px;box-shadow:0 12px 30px rgba(180,35,44,.12)}
+.jd-nav .jd-out{background:#fff;color:var(--red);border:1px solid var(--red);box-shadow:0 5px 0 #f0c4c7}
+.jd-title{display:block;font-size:clamp(40px,6vw,64px);line-height:1.05;font-weight:700;color:var(--ink);margin:16px 0}
+.jd-title em{font-style:normal;color:var(--red)}
+.home-text{font-size:22px}
+input[name=but_logout]{position:fixed;top:16px;right:16px;z-index:50;height:auto !important;background:#fff !important;color:var(--red) !important;border:1px solid var(--red) !important;box-shadow:0 5px 0 #f0c4c7}
+.home-image{border-radius:24px;box-shadow:0 30px 60px rgba(180,35,44,.25)}

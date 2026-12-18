@@ -31,7 +31,7 @@ echo '</script>';
 ?>
 <html>
     <head>
-        <title>Create simple login page with PHP and MySQL</title>
+        <title>Login - JeevanDrop</title>
         <link href="style2.css" rel="stylesheet" type="text/css">
     <link rel="stylesheet" href="/theme.css">
 </head>

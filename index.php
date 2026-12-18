@@ -31,7 +31,7 @@ echo '</script>';
 ?>
 <html>
     <head>
-        <title>Login</title>
+        <title>Login - JeevanDrop</title>
         <link href="style2.css" rel="stylesheet" type="text/css">
     <link rel="stylesheet" href="/theme.css">
 </head>
@@ -39,7 +39,9 @@ echo '</script>';
         <div class="container">
             <form method="post" action="">
                 <div id="div_login">
-                    <h1>Login</h1>
+                    <b class="jd-brand">JeevanDrop</b>
+                    <h1>Welcome back</h1>
+                    <p class="jd-sub">Log in to donate or find a donor.</p>
                     <div>
                         <input type="text" class="textbox" id="txt_uname" name="txt_uname" placeholder="Username" />
                     </div>

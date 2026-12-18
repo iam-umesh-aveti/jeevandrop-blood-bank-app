@@ -15,7 +15,7 @@ if(isset($_POST['but_logout'])){
 <!doctype html>
 <html>
     <head>
-        <title>This is new one</title>
+        <title>JeevanDrop</title>
     <link rel="stylesheet" href="/theme.css">
 </head>
     
