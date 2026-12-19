@@ -8,8 +8,14 @@ Built with PHP, Apache and MySQL, and deployed on Kubernetes (AWS EKS).
 
 | Repository | What it holds |
 |------------|---------------|
-| `jeevandrop-blood-bank-app` | Website code, Dockerfile and Jenkinsfile |
-| `jeevandrop-blood-bank-gitops` | Kubernetes manifests, the Argo CD file, and the `terraform/` folder |
+| [jeevandrop-blood-bank-app](https://github.com/iam-umesh-aveti/jeevandrop-blood-bank-app) | Website code, Dockerfile and Jenkinsfile |
+| [jeevandrop-blood-bank-gitops](https://github.com/iam-umesh-aveti/jeevandrop-blood-bank-gitops) | Kubernetes manifests, Argo CD file and Terraform |
+
+### Quick links
+
+- [Terraform (EKS cluster)](https://github.com/iam-umesh-aveti/jeevandrop-blood-bank-gitops/tree/main/terraform)
+- [Argo CD application](https://github.com/iam-umesh-aveti/jeevandrop-blood-bank-gitops/tree/main/argocd)
+- [Kubernetes manifests](https://github.com/iam-umesh-aveti/jeevandrop-blood-bank-gitops)
 
 ## Features
 
