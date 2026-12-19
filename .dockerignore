@@ -1,2 +1,6 @@
 .git
 README.md
+Jenkinsfile
+docs
+terraform
+database
