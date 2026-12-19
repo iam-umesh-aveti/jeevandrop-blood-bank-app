@@ -4,6 +4,13 @@ JeevanDrop is a blood donation web app. People can sign up, log in, register as 
 
 Built with PHP, Apache and MySQL, and deployed on Kubernetes (AWS EKS).
 
+## Repositories
+
+| Repository | What it holds |
+|------------|---------------|
+| `jeevandrop-blood-bank-app` | Website code, Dockerfile and Jenkinsfile |
+| `jeevandrop-blood-bank-gitops` | Kubernetes manifests, the Argo CD file, and the `terraform/` folder |
+
 ## Features
 
 - Sign up and log in, with a logout button
