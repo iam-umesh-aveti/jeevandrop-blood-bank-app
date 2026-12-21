@@ -179,7 +179,7 @@ If Jenkins and SonarQube run on the same server, you can use `http://localhost:8
 You should see the `sonarqube` container running and Jenkins `active`.
 
 
-# Part 1: GitOps repo and EKS cluster
+# GitOps repo and EKS cluster
 
 All commands run on an admin machine or server with the AWS CLI configured (an IAM role is best).
 
@@ -262,7 +262,7 @@ Traefik ingress controller (needs Helm):
     kubectl -n traefik get svc traefik
 
 
-# Part 2: Argo CD
+# Argo CD
 
 ## Step 1: Install Argo CD
 
