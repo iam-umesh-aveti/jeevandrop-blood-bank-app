@@ -51,14 +51,6 @@ Related repositories:
 - jeevandrop-blood-bank-app (this repo): application code and Jenkinsfile
 - jeevandrop-blood-bank-gitops: Kubernetes manifests, Argo CD file and Terraform
 
-## Run locally with Docker
-
-    docker build -t jeevandrop:app .
-    docker build -t jeevandrop:db ./database
-
-Run the database container first, then the app container, and open the app in your browser. Use the settings in `compose.yml` if you prefer Docker Compose.
-
-
 # Part 1: CI server setup (Jenkins, Docker, Git, SonarQube)
 
 Use one Amazon Linux 2023 server (EC2). Recommended size: t3.large (2 vCPU, 8 GB RAM) or bigger, because Jenkins and SonarQube run together.
